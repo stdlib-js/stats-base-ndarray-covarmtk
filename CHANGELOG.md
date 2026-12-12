@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-14)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`9ed87af`](https://github.com/stdlib-js/stdlib/commit/9ed87af15796c7cd3c4bfbff1b725231cb3f39b7) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/covarmtk` [(#17411)](https://github.com/stdlib-js/stdlib/pull/17411) _(by yashkakkar3, Athan Reines)_
 -   [`1ba3724`](https://github.com/stdlib-js/stdlib/commit/1ba37246a4f68a546b4f9d126a9ce6723beaae05) - **refactor:** remove unnecessary generics _(by Athan Reines)_
 -   [`0441534`](https://github.com/stdlib-js/stdlib/commit/0441534f93aa61b7b393d9f0589f6099b93b059d) - **docs:** update copy _(by Athan Reines)_
 -   [`01bc5a1`](https://github.com/stdlib-js/stdlib/commit/01bc5a198b201670a4f90380696c8dd0a4f4395d) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
@@ -27,10 +28,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   yashkakkar3
 
 </section>
 
