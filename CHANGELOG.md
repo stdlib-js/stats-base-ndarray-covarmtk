@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-12)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`0814dde`](https://github.com/stdlib-js/stdlib/commit/0814dde581658b5ef3112f3cb16469e390d02529) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`9ed87af`](https://github.com/stdlib-js/stdlib/commit/9ed87af15796c7cd3c4bfbff1b725231cb3f39b7) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/covarmtk` [(#17411)](https://github.com/stdlib-js/stdlib/pull/17411) _(by yashkakkar3, Athan Reines)_
 -   [`1ba3724`](https://github.com/stdlib-js/stdlib/commit/1ba37246a4f68a546b4f9d126a9ce6723beaae05) - **refactor:** remove unnecessary generics _(by Athan Reines)_
 -   [`0441534`](https://github.com/stdlib-js/stdlib/commit/0441534f93aa61b7b393d9f0589f6099b93b059d) - **docs:** update copy _(by Athan Reines)_
