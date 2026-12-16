@@ -46,7 +46,7 @@ The population [covariance][covariance] of two finite size populations of size `
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_N}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)" data-equation="eq:population_covariance">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_covariance.svg" alt="Equation for the population covariance.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_covariance.svg" alt="Equation for the population covariance.">
     <br>
 </div> -->
 
@@ -61,7 +61,7 @@ where the population means are given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\mu_x = \frac{1}{N} \sum_{i=0}^{N-1} x_i" data-equation="eq:population_mean_for_x">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_x.svg" alt="Equation for the population mean for first array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_x.svg" alt="Equation for the population mean for first array.">
     <br>
 </div> -->
 
@@ -76,7 +76,7 @@ and
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\mu_y = \frac{1}{N} \sum_{i=0}^{N-1} y_i" data-equation="eq:population_mean_for_y">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_y.svg" alt="Equation for the population mean for second array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_y.svg" alt="Equation for the population mean for second array.">
     <br>
 </div> -->
 
@@ -91,7 +91,7 @@ Often in the analysis of data, the true population [covariance][covariance] is n
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_n}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)" data-equation="eq:unbiased_sample_covariance">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_unbiased_sample_covariance.svg" alt="Equation for computing an unbiased sample variance.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_unbiased_sample_covariance.svg" alt="Equation for computing an unbiased sample variance.">
     <br>
 </div> -->
 
@@ -106,7 +106,7 @@ where sample means are given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\bar{x} = \frac{1}{n} \sum_{i=0}^{n-1} x_i" data-equation="eq:sample_mean_for_x">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_x.svg" alt="Equation for the sample mean for first array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_x.svg" alt="Equation for the sample mean for first array.">
     <br>
 </div> -->
 
@@ -121,7 +121,7 @@ and
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\bar{y} = \frac{1}{n} \sum_{i=0}^{n-1} y_i" data-equation="eq:sample_mean_for_y">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_y.svg" alt="Equation for the sample mean for second array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_y.svg" alt="Equation for the sample mean for second array.">
     <br>
 </div> -->
 
@@ -133,38 +133,32 @@ The use of the term `n-1` is commonly referred to as Bessel's correction. Depend
 
 <!-- /.intro -->
 
+<section class="installation">
 
+## Installation
+
+```bash
+npm install @stdlib/stats-base-ndarray-covarmtk
+```
+
+Alternatively,
+
+-   To load the package in a website via a `script` tag without installation and bundlers, use the [ES Module][es-module] available on the [`esm`][esm-url] branch (see [README][esm-readme]).
+-   If you are using Deno, visit the [`deno`][deno-url] branch (see [README][deno-readme] for usage intructions).
+-   For use in Observable, or in browser/node environments, use the [Universal Module Definition (UMD)][umd] build available on the [`umd`][umd-url] branch (see [README][umd-readme]).
+
+The [branches.md][branches-url] file summarizes the available branches and displays a diagram illustrating their relationships.
+
+To view installation and usage instructions specific to each branch build, be sure to explicitly navigate to the respective README files on each branch, as linked to above.
+
+</section>
 
 <section class="usage">
 
 ## Usage
 
-To use in Observable,
-
 ```javascript
-covarmtk = require( 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray-covarmtk@umd/browser.js' )
-```
-
-To vendor stdlib functionality and avoid installing dependency trees for Node.js, you can use the UMD server build:
-
-```javascript
-var covarmtk = require( 'path/to/vendor/umd/stats-base-ndarray-covarmtk/index.js' )
-```
-
-To include the bundle in a webpage,
-
-```html
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray-covarmtk@umd/browser.js"></script>
-```
-
-If no recognized module system is present, access bundle contents via the global scope:
-
-```html
-<script type="text/javascript">
-(function () {
-    window.covarmtk;
-})();
-</script>
+var covarmtk = require( '@stdlib/stats-base-ndarray-covarmtk' );
 ```
 
 #### covarmtk( arrays )
@@ -217,16 +211,11 @@ The function has the following parameters:
 
 <!-- eslint no-undef: "error" -->
 
-```html
-<!DOCTYPE html>
-<html lang="en">
-<body>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/random-discrete-uniform@umd/browser.js"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-tensor0d-generic@umd/browser.js"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-to-array@umd/browser.js"></script>
-<script type="text/javascript" src="https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray-covarmtk@umd/browser.js"></script>
-<script type="text/javascript">
-(function () {
+```javascript
+var discreteUniform = require( '@stdlib/random-discrete-uniform' );
+var GenericTensor0D = require( '@stdlib/ndarray-tensor0d-generic' );
+var ndarray2array = require( '@stdlib/ndarray-to-array' );
+var covarmtk = require( '@stdlib/stats-base-ndarray-covarmtk' );
 
 // Define array options:
 var opts = {
@@ -250,11 +239,6 @@ var meany = new GenericTensor0D( 0.0 );
 // Calculate the sample covariance:
 var v = covarmtk( [ x, y, correction, meanx, meany ] );
 console.log( v );
-
-})();
-</script>
-</body>
-</html>
 ```
 
 </section>
