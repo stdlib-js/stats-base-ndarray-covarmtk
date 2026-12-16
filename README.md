@@ -46,7 +46,7 @@ The population [covariance][covariance] of two finite size populations of size `
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_N}} = \frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu_x)(y_i - \mu_y)" data-equation="eq:population_covariance">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_covariance.svg" alt="Equation for the population covariance.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_covariance.svg" alt="Equation for the population covariance.">
     <br>
 </div> -->
 
@@ -61,7 +61,7 @@ where the population means are given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\mu_x = \frac{1}{N} \sum_{i=0}^{N-1} x_i" data-equation="eq:population_mean_for_x">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_x.svg" alt="Equation for the population mean for first array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_x.svg" alt="Equation for the population mean for first array.">
     <br>
 </div> -->
 
@@ -76,7 +76,7 @@ and
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\mu_y = \frac{1}{N} \sum_{i=0}^{N-1} y_i" data-equation="eq:population_mean_for_y">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_y.svg" alt="Equation for the population mean for second array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_population_mean_for_y.svg" alt="Equation for the population mean for second array.">
     <br>
 </div> -->
 
@@ -91,7 +91,7 @@ Often in the analysis of data, the true population [covariance][covariance] is n
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\operatorname{\mathrm{cov_n}} = \frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x}_n)(y_i - \bar{y}_n)" data-equation="eq:unbiased_sample_covariance">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_unbiased_sample_covariance.svg" alt="Equation for computing an unbiased sample variance.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_unbiased_sample_covariance.svg" alt="Equation for computing an unbiased sample variance.">
     <br>
 </div> -->
 
@@ -106,7 +106,7 @@ where sample means are given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\bar{x} = \frac{1}{n} \sum_{i=0}^{n-1} x_i" data-equation="eq:sample_mean_for_x">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_x.svg" alt="Equation for the sample mean for first array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_x.svg" alt="Equation for the sample mean for first array.">
     <br>
 </div> -->
 
@@ -121,7 +121,7 @@ and
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\bar{y} = \frac{1}{n} \sum_{i=0}^{n-1} y_i" data-equation="eq:sample_mean_for_y">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@f89bff6f9eb5b66d7285c280a286bd36fc074619/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_y.svg" alt="Equation for the sample mean for second array.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@0814dde581658b5ef3112f3cb16469e390d02529/lib/node_modules/@stdlib/stats/base/ndarray/covarmtk/docs/img/equation_sample_mean_for_y.svg" alt="Equation for the sample mean for second array.">
     <br>
 </div> -->
 
